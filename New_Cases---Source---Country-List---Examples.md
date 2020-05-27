@@ -13,6 +13,6 @@
 ### Example 1  Only Infections Curve
 > python .\covid19-datakit.py -i .\data\new_cases.csv -c 'World' -o test.png -m ac
 
-### Example 2  Vuong model : Sume Infection - Recovery rate  (fix)
+### Example 2  Vuong model (proposal) : Sume Infection - Recovery rate  (fix)
 
 > python .\covid19-datakit.py -i .\data\new_cases.csv -c 'United States' -o test.png -m gs -g ‘0.95’
