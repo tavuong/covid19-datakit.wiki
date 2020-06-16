@@ -26,8 +26,8 @@ covid19-datakit
 ## country list ./data/vmodel_testlist.csv
 ## -s '7X'
 
-* 71 : estimated R- Factor (only one Country)
-* 72 : confirmed Cases
+* 71 : dailly confirmed Cases
+* 72 : accumulated confirmed Cases
 * 73 : active Infections by fix recovry factor (for example -g '0.9')
 * 74 : unity active Infection by fix recovry factor (for example -g '0.9')
 * 75 : V Algorith:  active Infections 
