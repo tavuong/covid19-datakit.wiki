@@ -1,4 +1,6 @@
-MODE
+(This page is MediaWiki-format)
+
+MODE 
 
 mode 1-6: Visualization for one country
 
