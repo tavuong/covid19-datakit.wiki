@@ -35,5 +35,5 @@ covid19-datakit
 
 ## Example command
 
-## python .\covid19-VuongSimulator.py -c 'World' -o test.png -n .\data\new_cases.csv -d .\data\new_deaths.csv -g '0.98' -r '14' -t '7' -s '76'
+## python ./covid19-VuongSimulator.py -c 'World' -o test.png -n ./data/new_cases.csv -d ./data/new_deaths.csv -g '0.98' -r '14' -t '7' -s '76'
 ![Example Test](https://vuongblog.files.wordpress.com/2020/06/kit_simulator_example1-.png)
