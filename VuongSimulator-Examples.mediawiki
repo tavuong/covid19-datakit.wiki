@@ -1,4 +1,5 @@
 (This page is MediaWiki-format)
+Examples commands used to  Windows
 
 MODE 
 
@@ -18,9 +19,11 @@ The list of countries is in ./data/vmodel_testlist.csv
 
 Edit it
 
- python .\covid19-VuongSimulator.py -c ‘World’ -o test.png -m ta -n .\data\new_cases.csv -d .\data\new_deaths.csv -g ‘0.98’ -r ‘14’ -t ‘7’ -s ‘8’
+ python .\covid19-VuongSimulator.py -c ‘World’ -o test.png -m ta -n .\data\new_cases.csv -d .\data\new_deaths.csv -g ‘0.98’ -r ‘14’ -t ‘7’ -s ‘76’
 -c 'World' is a dummy. But don't take the wrong country Name. It could be a fault!
 -g ‘0.98’ is dummy by modus 6-8
 
  python .\covid19-VuongSimulator.py -c ‘World’ -o test.png -n .\data\new_cases.csv -d .\data\new_deaths.csv -g ‘0.98’ -r ‘14’ -t ‘7’ -s ‘76’
 
+RASPBERRY COMMAND used SSH without '' and Location wit Back flash /
+ python3 ./covid19-VuongSimulator.py -c ‘World’ -o test.png -m ta -n ./data/new_cases.csv -d ./data/new_deaths.csv -g 0.98 -r 14 -t 7 -s 76
