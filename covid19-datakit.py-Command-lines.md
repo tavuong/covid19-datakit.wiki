@@ -22,6 +22,6 @@ covid19-datakit
 
 ## Example command
 
-## $ python .\covid19-datakit.py -i .\data\new_cases.csv -c Italy -o test.png -m gs -g ‘0.8’
+## $ python .\covid19-datakit.py -i .\data\new_cases.csv -c Italy -o test.png -m gs -g 0.8
 
 [![N|](https://vuongblog.files.wordpress.com/2020/06/kit_italy_example.png) Data analysis example for Italy 
